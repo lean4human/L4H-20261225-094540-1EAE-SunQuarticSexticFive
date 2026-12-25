@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The all-zero tuple works at zero for every listed triple, whose denominator is positive.",
+      "clause": "inputs",
+      "conclusion": "The outer variable has exponent four and the numerator variable exponent six, with a square added to each.",
+      "definitions": "Natural input includes zero and each witness can depend on the input.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. Natural input includes zero and each witness can depend on the input.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Each natural input is quantified for each of the five ordered parameter triples.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line ten. Natural input includes zero and each witness can depend on the input.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-zero tuple works at zero for every listed triple, whose denominator is positive.",
+      "clause": "witness",
+      "conclusion": "The outer variable has exponent four and the numerator variable exponent six, with a square added to each.",
+      "definitions": "Four natural coordinates give exactly the nonnegative domain of each representation.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. Four natural coordinates give exactly the nonnegative domain of each representation.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Each natural input is quantified for each of the five ordered parameter triples.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line ten. Four natural coordinates give exactly the nonnegative domain of each representation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-zero tuple works at zero for every listed triple, whose denominator is positive.",
+      "clause": "order",
+      "conclusion": "The outer variable has exponent four and the numerator variable exponent six, with a square added to each.",
+      "definitions": "The tuple or parameter positions are preserved exactly when read from left to right.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The tuple or parameter positions are preserved exactly when read from left to right.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Each natural input is quantified for each of the five ordered parameter triples.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line ten. The tuple or parameter positions are preserved exactly when read from left to right.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-zero tuple works at zero for every listed triple, whose denominator is positive.",
+      "clause": "choices",
+      "conclusion": "The outer variable has exponent four and the numerator variable exponent six, with a square added to each.",
+      "definitions": "The finite membership guard permits every listed coefficient choice and no extra choices.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The finite membership guard permits every listed coefficient choice and no extra choices.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Each natural input is quantified for each of the five ordered parameter triples.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line ten. The finite membership guard permits every listed coefficient choice and no extra choices.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-zero tuple works at zero for every listed triple, whose denominator is positive.",
+      "clause": "identity",
+      "conclusion": "The outer variable has exponent four and the numerator variable exponent six, with a square added to each.",
+      "definitions": "The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Each natural input is quantified for each of the five ordered parameter triples.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line ten. The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9a0cc92013cfc8fc2f92b3e64f77af9e3b5b0349ad1b3cd993378c69bb0b49b6",
+  "repository": "lean4human/L4H-20261225-094540-1EAE-SunQuarticSexticFive",
+  "reviewer_operation": "site-review-rLQOz74FMiJ3MLcVJBY8tXgoHp-U8R84q9s6VWpF9EI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete clause set against line ten of the pinned author edition and both translations. Each natural input is quantified for each of the five ordered parameter triples. The outer variable has exponent four and the numerator variable exponent six, with a square added to each. The all-zero tuple works at zero for every listed triple, whose denominator is positive.",
+  "source_digest": "500865fdd8ede2f9c7932c6ed28b0c897539dab8c2b06ed814cbfea1b03c244f",
+  "target_id": "proposition"
+}

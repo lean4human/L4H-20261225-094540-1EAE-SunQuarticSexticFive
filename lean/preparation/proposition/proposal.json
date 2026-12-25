@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "each n = 0,1,2,...",
+      "id": "inputs",
+      "lean_fragment": "∀ n : Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x,y,z,w nonnegative integers",
+      "id": "witness",
+      "lean_fragment": "∃ x y z w : Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(a,b, m) is among the triples",
+      "id": "order",
+      "lean_fragment": "∀ a b m : Nat, (a, b, m) ∈",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(1,7,8), (1,11,12), (2,7,8), (3,11,12), (5,7,8)",
+      "id": "choices",
+      "lean_fragment": "(1, 7, 8), (1, 11, 12), (2, 7, 8), (3, 11, 12), (5, 7, 8)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a*x^4 + y^2 + (b*z^6 + w^2)/m",
+      "id": "identity",
+      "lean_fragment": "m * n = m * (a * x ^ 4 + y ^ 2) + b * z ^ 6 + w ^ 2",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-3bd8a23552610bdbccbf333a01b554173f1568fb",
+  "reading": {
+    "en": {
+      "contribution": "All five triples must work even though the weight of the fourth power varies.",
+      "credit": "Zhi-Wei Sun posed these cases in the comments to his sequence on sums of mixed powers. His revision history records the choices of coefficients.",
+      "motivation": "The weight of the sixth power is one less than the denominator in each triple.",
+      "statement": "Choose any ordered triple $(a,b,m)$ from the following list.\n\n$(1,7,8),(1,11,12),(2,7,8),(3,11,12),(5,7,8)$.\n\nFor every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ satisfying\n$$n=ax^4+y^2+\\frac{bz^6+w^2}{m}\\,?$$",
+      "title": "Five coefficient triples for a fourth power, a sixth power and two squares"
+    },
+    "zh": {
+      "contribution": "四次幂的权重会变化，五组三元组都必须成立。",
+      "credit": "孙智伟在混合幂表示数列的评论中提出这些情形，修订记录保留了各组系数。",
+      "motivation": "每一组中六次幂的系数都比分母小一。",
+      "statement": "从下列有序三元组中任取一组 $(a,b,m)$。\n\n$(1,7,8),(1,11,12),(2,7,8),(3,11,12),(5,7,8)$。\n\n对每个非负整数 $n$，是否都存在非负整数 $x,y,z,w$ 满足\n$$n=ax^4+y^2+\\frac{bz^6+w^2}{m}\\,?$$",
+      "title": "四次幂、六次幂和两个平方的五组系数"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-094540-1EAE-SunQuarticSexticFive",
+  "review_scope": {
+    "boundary_cases": "This includes zero and has no cutoff. The last coordinate can be any nonnegative integer.",
+    "correspondence": {
+      "conclusion": "Four nonnegative integers realize this value for the chosen form.",
+      "correspondence": "Multiplication by the specified positive denominator enforces exact division. Membership selects one allowed coefficient or ordered triple. The witnesses can depend on this choice and the input.",
+      "definitions": "The input and all four variables are nonnegative integers. Each listed form has positive integer weights and denominator.",
+      "hypotheses": "An explicitly listed form and any nonnegative integer.",
+      "reviewer": "site-review-rLQOz74FMiJ3MLcVJBY8tXgoHp-U8R84q9s6VWpF9EI",
+      "scope": "This includes zero and has no cutoff. The last coordinate can be any nonnegative integer.",
+      "source_statement": "Choose any ordered triple $(a,b,m)$ from the following list.\n\n$(1,7,8),(1,11,12),(2,7,8),(3,11,12),(5,7,8)$.\n\nFor every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ satisfying\n$$n=ax^4+y^2+\\frac{bz^6+w^2}{m}\\,?$$"
+    },
+    "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+    "domains": "The input and all four variables are nonnegative integers. Each listed form has positive integer weights and denominator.",
+    "nonvacuity": "Four zeros represent zero under every coefficient choice.",
+    "preparer": "site-publication-3bd8a23552610bdbccbf333a01b554173f1568fb",
+    "reviewer": "site-review-rLQOz74FMiJ3MLcVJBY8tXgoHp-U8R84q9s6VWpF9EI",
+    "source_sha256": "500865fdd8ede2f9c7932c6ed28b0c897539dab8c2b06ed814cbfea1b03c244f",
+    "target_digest": "e85755e20307c897207330ca6add6586ba9d6655b3bd4f251641d6afec26c695"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhi-Wei Sun"
+    ],
+    "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, line ten, Conjecture three.",
+    "path": "README.md",
+    "prior_credit": "Zhi-Wei Sun posed these cases in the comments to his sequence on sums of mixed powers. His revision history records the choices of coefficients.",
+    "revision": "3bd8a23552610bdbccbf333a01b554173f1568fb",
+    "sha256": "500865fdd8ede2f9c7932c6ed28b0c897539dab8c2b06ed814cbfea1b03c244f"
+  },
+  "source_digest": "500865fdd8ede2f9c7932c6ed28b0c897539dab8c2b06ed814cbfea1b03c244f",
+  "sources": {
+    "README.md": {
+      "sha256": "500865fdd8ede2f9c7932c6ed28b0c897539dab8c2b06ed814cbfea1b03c244f"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Init\n\ndef wishpool_target_prop : Prop :=\n  ∀ a b m : Nat, (a, b, m) ∈\n    ([(1, 7, 8), (1, 11, 12), (2, 7, 8), (3, 11, 12), (5, 7, 8)] : List (Nat × Nat × Nat)) →\n    ∀ n : Nat, ∃ x y z w : Nat,\n      m * n = m * (a * x ^ 4 + y ^ 2) + b * z ^ 6 + w ^ 2\n",
+    "state": "preparing",
+    "target_digest": "e85755e20307c897207330ca6add6586ba9d6655b3bd4f251641d6afec26c695"
+  },
+  "target_id": "proposition"
+}
