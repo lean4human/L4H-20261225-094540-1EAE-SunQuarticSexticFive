@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "e85755e20307c897207330ca6add6586ba9d6655b3bd4f251641d6afec26c695",
-      "source": {
-        "revision": "3bd8a23552610bdbccbf333a01b554173f1568fb",
-        "path": "README.md",
-        "sha256": "500865fdd8ede2f9c7932c6ed28b0c897539dab8c2b06ed814cbfea1b03c244f",
-        "authors": [
-          "Zhi-Wei Sun"
-        ],
-        "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, line ten, Conjecture three.",
-        "prior_credit": "Zhi-Wei Sun posed these cases in the comments to his sequence on sums of mixed powers. His revision history records the choices of coefficients."
-      },
       "reading": {
         "en": {
           "statement": "Choose any ordered triple $(a,b,m)$ from the following list.\n\n$(1,7,8),(1,11,12),(2,7,8),(3,11,12),(5,7,8)$.\n\nFor every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ satisfying\n$$n=ax^4+y^2+\\frac{bz^6+w^2}{m}\\,?$$",
@@ -35,7 +23,43 @@
           "title": "四次幂、六次幂和两个平方的五组系数",
           "value": "四次幂的权重会变化，五组三元组都必须成立。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "This includes zero and has no cutoff. The last coordinate can be any nonnegative integer.",
+        "correspondence": {
+          "conclusion": "Four nonnegative integers realize this value for the chosen form.",
+          "correspondence": "Multiplication by the specified positive denominator enforces exact division. Membership selects one allowed coefficient or ordered triple. The witnesses can depend on this choice and the input.",
+          "definitions": "The input and all four variables are nonnegative integers. Each listed form has positive integer weights and denominator.",
+          "hypotheses": "An explicitly listed form and any nonnegative integer.",
+          "reviewer": "site-review-rLQOz74FMiJ3MLcVJBY8tXgoHp-U8R84q9s6VWpF9EI",
+          "scope": "This includes zero and has no cutoff. The last coordinate can be any nonnegative integer.",
+          "source_statement": "Choose any ordered triple $(a,b,m)$ from the following list.\n\n$(1,7,8),(1,11,12),(2,7,8),(3,11,12),(5,7,8)$.\n\nFor every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ satisfying\n$$n=ax^4+y^2+\\frac{bz^6+w^2}{m}\\,?$$"
+        },
+        "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+        "domains": "The input and all four variables are nonnegative integers. Each listed form has positive integer weights and denominator.",
+        "evidence": {
+          "audit_sha256": "bc7329f5d3bdb8124bb964940642dbcb7220879016cd708538a488feb7829092",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9a0cc92013cfc8fc2f92b3e64f77af9e3b5b0349ad1b3cd993378c69bb0b49b6"
+        },
+        "nonvacuity": "Four zeros represent zero under every coefficient choice.",
+        "preparer": "site-publication-3bd8a23552610bdbccbf333a01b554173f1568fb",
+        "reviewer": "site-review-rLQOz74FMiJ3MLcVJBY8tXgoHp-U8R84q9s6VWpF9EI",
+        "source_sha256": "500865fdd8ede2f9c7932c6ed28b0c897539dab8c2b06ed814cbfea1b03c244f",
+        "target_digest": "e85755e20307c897207330ca6add6586ba9d6655b3bd4f251641d6afec26c695"
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, line ten, Conjecture three.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun posed these cases in the comments to his sequence on sums of mixed powers. His revision history records the choices of coefficients.",
+        "revision": "3bd8a23552610bdbccbf333a01b554173f1568fb",
+        "sha256": "500865fdd8ede2f9c7932c6ed28b0c897539dab8c2b06ed814cbfea1b03c244f"
+      },
+      "state": "ready",
+      "target_digest": "e85755e20307c897207330ca6add6586ba9d6655b3bd4f251641d6afec26c695"
     }
   }
 }
